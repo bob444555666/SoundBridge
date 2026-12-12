@@ -1,0 +1,9 @@
+name = "soundbridge-accounts-api"
+main = "worker.js"
+compatibility_date = "2026-12-12"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "soundbridge-accounts"
+database_id = "669d333c-6c6a-491d-bd25-08eb11a4b31c"
